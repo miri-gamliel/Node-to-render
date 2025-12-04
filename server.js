@@ -27,10 +27,13 @@ app.get('/services', async (req, res) => {
   } catch (err) {
     console.error(err);
     res.status(500).json({ error: 'Failed to fetch services' });
-
+  }
+});
 
 // ברירת מחדל ל־Render
 const port = process.env.PORT || 3000;
 app.listen(port, () => {
   console.log(`Server is running on port ${port}`);
 });
+  
+
